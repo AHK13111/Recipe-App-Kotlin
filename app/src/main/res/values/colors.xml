@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary App Colors -->
+    <color name="purple_200">#956FE2</color>
+    <color name="purple_500">#7B5CE5</color>
+    <color name="purple_700">#5E3CC2</color>
+
+    <color name="orange_200">#FFB74D</color>
+    <color name="orange_500">#FF9800</color>
+    <color name="orange_700">#F57C00</color>
+
+    <color name="green_200">#81C784</color>
+    <color name="green_500">#4CAF50</color>
+    <color name="green_700">#388E3C</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_100">#F5F5F5</color>
+    <color name="gray_300">#E0E0E0</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="gray_700">#616161</color>
+    <color name="gray_900">#212121</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#555555</color>
+
+    <!-- Accent / Highlight -->
+    <color name="red_500">#F44336</color>
+    <color name="yellow_500">#FFEB3B</color>
+    <color name="blue_500">#2196F3</color>
+</resources>

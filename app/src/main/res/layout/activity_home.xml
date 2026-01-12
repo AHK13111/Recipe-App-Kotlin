@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingBottom="16dp"
+        android:text="Recipe Categories"
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- Use weight to expand buttons to fill the rest of the screen -->
+    <Button
+        android:id="@+id/btnBreakfast"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Breakfast"
+        android:backgroundTint="@color/purple_200"
+        android:textColor="@android:color/white"
+        android:drawableStart="@drawable/ic_breakfast"
+        android:drawablePadding="8dp"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="8dp"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnLunch"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Lunch"
+        android:backgroundTint="@color/purple_200"
+        android:textColor="@android:color/white"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="8dp"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnDinner"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Dinner"
+        android:backgroundTint="@color/purple_200"
+        android:textColor="@android:color/white"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="8dp"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnDessert"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Dessert"
+        android:backgroundTint="@color/purple_200"
+        android:textColor="@android:color/white"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="8dp"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnDrinks"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Drinks"
+        android:backgroundTint="@color/purple_200"
+        android:textColor="@android:color/white"
+        android:background="@drawable/rounded_button"
+        android:padding="12dp"/>
+</LinearLayout>
